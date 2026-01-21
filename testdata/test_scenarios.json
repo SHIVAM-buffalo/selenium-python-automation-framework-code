@@ -1,0 +1,20 @@
+[
+  {
+    "goingfrom": "New Delhi",
+    "goingto": "Bangalore",
+    "date": "February 20th, 2026",
+    "stops": "Non Stop"
+  },
+  {
+    "goingfrom": "Mumbai",
+    "goingto": "Bangalore",
+    "date": "February 10th, 2026",
+    "stops": "2 Stop"
+  },
+  {
+    "goingfrom": "New Delhi",
+    "goingto": "New York",
+    "date": "January 10th, 2026",
+    "stops": "2 Stop"
+  }
+]

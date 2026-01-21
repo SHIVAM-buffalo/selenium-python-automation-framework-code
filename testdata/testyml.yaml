@@ -1,0 +1,9 @@
+- goingfrom: New Delhi
+  goingto: Bangalore
+  date: February 20th, 2026
+  stops: 1 Stop
+
+- goingfrom: Jaipur
+  goingto: Bangalore
+  date: February 10th, 2026
+  stops: 1 Stop
